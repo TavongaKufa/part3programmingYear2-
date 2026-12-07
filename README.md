@@ -9,3 +9,5 @@
 1. Ensure Docker Desktop is running.
 2. Run `docker-compose up --build` in the root directory.
 3. Access the app at `http://localhost:5081`.
+## Video Presentation
+[Click here to watch the RaceDay Part 3 Demo](https://youtu.be/zqVFoL6CBz4?si=N3GOtLGPj-QfL0dj)
